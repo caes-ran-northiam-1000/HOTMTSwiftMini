@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'HoldOnToMyTextsSwift-product' in project 'HoldOnToMyTextsSwift' (no dependencies)
